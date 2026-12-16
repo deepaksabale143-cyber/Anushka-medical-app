@@ -1,1 +1,0 @@
-# Anushka-medical-app
